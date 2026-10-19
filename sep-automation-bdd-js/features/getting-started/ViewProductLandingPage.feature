@@ -9,11 +9,22 @@ Feature: View Product Landing Page
     #*      logo, Terms and Conditions, Privacy Policy, Disclaimer, Cookie Policy
     
     #* AC4: The system displays "Need help? Contact us at enrollment@cydeo.com" in the footer on the right.
-
-
-    #TODO: Create scenarios that cover all the acceptance criteria
-    
     Background:
         Given user is on the enrollment page
 
+    @sep07-1
+    Scenario: Display the secure checkout title
+        Then the secure checkout title is displayed
+
+    @sep07-2
+    Scenario: Display the program name
+        Then the program name is displayed
+
+    @sep07-3
+    Scenario: Display the footer logo and links in the required order
+        Then the footer logo and links are displayed in the required order
+
+    @sep07-4
+    Scenario: Display the support contact in the footer
+        Then the footer displays the support contact
 
