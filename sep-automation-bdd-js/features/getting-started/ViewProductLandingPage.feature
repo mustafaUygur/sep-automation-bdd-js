@@ -13,8 +13,8 @@ Feature: View Product Landing Page
         Given user is on the enrollment page
 
     @sep07-1
-    Scenario: Display the secure checkout title
-        Then the secure checkout title is displayed
+    Scenario: Display the Cydeo Secure Checkout title
+        Then the Cydeo Secure Checkout title is displayed
 
     @sep07-2
     Scenario: Display the program name
@@ -27,4 +27,3 @@ Feature: View Product Landing Page
     @sep07-4
     Scenario: Display the support contact in the footer
         Then the footer displays the support contact
-

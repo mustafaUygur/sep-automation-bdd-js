@@ -3,7 +3,7 @@ import { expect } from "@playwright/test";
 import { leftMainPage } from "../../globalPagesSetup.js";
 import { productInfo } from "../../utilities/qa-data-reader.js";
 
-Then("the secure checkout title is displayed", async function () {
+Then("the Cydeo Secure Checkout title is displayed", async function () {
   await expect(leftMainPage.secureCheckout).toBeVisible();
 });
 
