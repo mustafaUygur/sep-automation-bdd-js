@@ -10,9 +10,7 @@ export class LeftMainPage extends BasePage {
     this.cydeoImageAtLeftWindow = page
       .locator('img[src="assets/images/logo.svg"]')
       .nth(1);
-    this.secureCheckout = page.getByText("Cydeo Secure Checkout", {
-      exact: true,
-    });
+    this.secureCheckout = page.getByText("Secure checkout", { exact: true });
     this.footerElements = page.locator('a[href*="https://cydeo.com/"]');
     this.programName = page.locator(".course-name a");
     this.supportContact = page

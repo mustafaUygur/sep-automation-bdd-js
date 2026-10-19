@@ -4,6 +4,7 @@ import { leftMainPage } from "../../globalPagesSetup.js";
 import { productInfo } from "../../utilities/qa-data-reader.js";
 
 Then("the Cydeo Secure Checkout title is displayed", async function () {
+  await expect(leftMainPage.cydeoImageAtLeftWindow).toBeVisible();
   await expect(leftMainPage.secureCheckout).toBeVisible();
 });
 
