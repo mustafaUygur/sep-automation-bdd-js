@@ -111,9 +111,11 @@ export class StartApplicationPage extends BasePage {
       "//p[@class = 'footer-text' and contains(text(), 'Need help?')]"
     );
 
-    this.nextButton = page.locator(
-      "//button[@class = 'next-button'][contains(text(), 'Next')]"
-    );
+    this.nextButton = page.getByRole("button", { name: "Next", exact: true });
+
+    this.paymentPlanHeading = page.getByText("Choose a payment plan", {
+      exact: true,
+    });
 
     this.programBasePrice = page.locator("//span[@class='ng-star-inserted']/s");
 
@@ -154,6 +156,22 @@ export class StartApplicationPage extends BasePage {
    */
   async enterPhoneNumber(phoneNumber) {
     await this.phoneNumberInputBox.fill(phoneNumber);
+  }
+
+  async fillPersonalDetails({ firstName, lastName, email, phoneNumber }) {
+    await this.page.getByRole("textbox", { name: "First Name" }).fill(firstName);
+    await this.page.getByRole("textbox", { name: "Last Name" }).fill(lastName);
+    await this.page.getByRole("textbox", { name: "Email Address" }).fill(email);
+    await this.page.getByRole("textbox", { name: "Phone" }).fill(phoneNumber);
+  }
+
+  async selectReferralSource(referralSource) {
+    await this.page
+      .getByText("How did you hear about us?", { exact: true })
+      .click();
+    await this.page
+      .getByRole("option", { name: referralSource, exact: true })
+      .click();
   }
 
   /**
