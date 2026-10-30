@@ -8,7 +8,15 @@ Feature: Click on the next button on step 1
     #*              b. Test by providing only the required fields
     
 
-    #TODO: Create scenarios that cover all the acceptance criteria
-
     Background:
         Given user is on the enrollment page
+
+    @sep19-1
+    Scenario Outline: Customer can continue with valid personal details
+        When customer submits valid "<details>" personal details
+        Then the payment plan step is displayed
+
+        Examples:
+            | details              |
+            | all fields           |
+            | only required fields |

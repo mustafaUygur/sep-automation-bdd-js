@@ -16,6 +16,7 @@
   "description": "",
   "type": "module",
   "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
     "@playwright/test": "^1.53.2",
     "@types/node": "^22.16.0"
   },
